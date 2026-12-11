@@ -1,2 +1,2 @@
 # frontend
-html,css,javascript
+HTML, CSS, SCSS and Javascript
